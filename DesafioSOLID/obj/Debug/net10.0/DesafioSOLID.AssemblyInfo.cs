@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DesafioSOLID")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+53e8449f2ff3e724eee20644f5c896ace46e3093")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b40d2662157af040577b779154a492d4e8f61881")]
 [assembly: System.Reflection.AssemblyProductAttribute("DesafioSOLID")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DesafioSOLID")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
